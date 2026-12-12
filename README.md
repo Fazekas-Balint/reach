@@ -89,3 +89,7 @@ Zero infrastructure required for the portfolio version. To promote to prod:
 - [attio.com](https://attio.com) — contact table density, filter chip pattern
 - [pipedrive.com](https://pipedrive.com) — kanban stage colour semantics
 - [notion.so](https://notion.so) — subtle card shadow, hover-open detail pattern
+
+## Built by
+
+Designed and built by [CodeWeld](https://codeweld.hu) — websites, webshops and web apps for small businesses. More work and contact: [codeweld.hu](https://codeweld.hu).

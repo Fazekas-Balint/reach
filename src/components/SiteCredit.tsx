@@ -36,6 +36,10 @@ export function SiteCredit() {
           Design &amp; build by{' '}
           <a href="https://balintfazekas.hu/" style={link}>
             Bálint Fazekas
+          </a>{' '}
+          &middot;{' '}
+          <a href="https://codeweld.hu/" style={link}>
+            CodeWeld
           </a>
         </span>
         <a href="https://balintfazekas.hu/en/projects/reach/" style={link}>
